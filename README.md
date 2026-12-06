@@ -1,8 +1,12 @@
 ![Sum Ergo Demonstro](readme-image.jpg)
 
-# Sum Ergo Demonstro RP2350 Demo — Custom PCB
+# Sum Ergo Demonstro RP2350 Demo - Custom PCB
 
 This repository contains a custom double-layer PCB design for running the [Sum Ergo Demonstro demo](https://www.linusakesson.net/scene/sum-ergo-demonstro/index.php) by Linus Åkesson on an Raspberry Pi Pico 2.
+
+Folders:
+- JSON : EasyEDA schematics/pcb
+- firmware : firmware for your pico2
 
 
 ## 📦 Bill of Materials (BOM)
